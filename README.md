@@ -1,2 +1,0 @@
-# azart
-My project
